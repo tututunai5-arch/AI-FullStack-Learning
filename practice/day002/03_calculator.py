@@ -1,0 +1,8 @@
+a = input("请输入第一个数字： ")
+b = input("请输入第二个数字：")
+a = float(a)
+b = float(b)
+print(a+b)
+print(a-b)
+print(a*b)
+print(a/b)
